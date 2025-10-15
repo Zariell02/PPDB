@@ -1,0 +1,8 @@
+{
+  "workbench.colorTheme": "SynthWave '84",
+  "synthwave84.enableGlow": true,
+  "synthwave84.brightness": "100%",
+  "synthwave84.effect": "on",
+  "synthwave84.vibrancy": "on",
+  "vscode_custom_css.imports": ["file:///C:/xampp/htdocs/PPDB%20ONLINE/.vscode/custom.css"]
+}

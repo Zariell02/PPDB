@@ -1,0 +1,49 @@
+/* Efek glow untuk komentar */
+.token.comment {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Efek glow untuk string */
+.token.string {
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+}
+
+/* Efek glow untuk keyword */
+.token.keyword {
+    text-shadow: 0 0 5px rgba(0, 0, 255, 0.5);
+}
+
+/* Efek glow untuk variable */
+.token.variable {
+    text-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}
+
+/* Efek glow untuk function */
+.token.function {
+    text-shadow: 0 0 5px rgba(255, 165, 0, 0.5);
+}
+
+/* Efek glow untuk angka */
+.token.number {
+    text-shadow: 0 0 5px rgba(255, 255, 0, 0.5);
+}
+
+/* Efek glow untuk operator */
+.token.operator {
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+/* Efek glow untuk tipe data */
+.token.type {
+    text-shadow: 0 0 5px rgba(255, 0, 255, 0.5);
+}
+
+/* Efek glow untuk attribute */
+.token.attr-name {
+    text-shadow: 0 0 5px rgba(128, 0, 128, 0.5);
+}
+
+/* Efek glow untuk tag */
+.token.tag {
+    text-shadow: 0 0 5px rgba(255, 105, 180, 0.5);
+}
